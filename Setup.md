@@ -32,10 +32,11 @@
 		alias code="/C/Program\ Files/Microsoft\ VS\ Code/bin/code"
 		```	
 	* Save and close the notepad
-1. 
 1. Restart Git Bash
 1. Verify that Your prompt is: `[UserName]@[MachineName] MINGW64 /c/github`
 1. Verify that Visual Studio Code can be launched by typing in the command: `code`
+1. Setup the default code editor for bash shell
+	* Command: `git config --global core.editor "code --wait"`
 1. Learn: the `cd` command and path string in bash shell
 	* `cd` means current directory.
 	* In bash shell, your path starts with `/` (the first one is called root, not slash), `/c` is your c drive and `/c/github` is the folder github directly under your c drive.
