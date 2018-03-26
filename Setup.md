@@ -39,6 +39,8 @@
 	* `cd` means current directory.
 	* In bash shell, your path starts with `/` (the first one is called root, not slash), `/c` is your c drive and `/c/github` is the folder github directly under your c drive.
 	* `cd /c/github` means changing your current directory to `/c/github`
+	* `..` means the parent directory.  If you are in `/c/github`, command `cd ..` will bring you to its parent directory: `/c`
+	* `.` means your current directory. 
 	* command: `ls`
 		* `ls` command will list all files and folders in the current directory.
 
@@ -53,7 +55,7 @@
 	* command: `cd learning`
 		* Without specifying the `/` (root), the `cd` command is setting a location relative to your current location.  Since your current location is `/c/github`, the new location should be `/c/github/learning`
 	* Verify: Your prompt should reflect the new location
-	* Verify: Your prompt should now have something new in light blue `(master)`.  This tells you that you are current in the master branch.
+	* Verify: Your prompt should now have something new in light blue `(master)`.  This tells you that you are current 1. in a git repository; 2. in the master branch.
 	* Verify:
 		* command: `ls`
 		* You should see a list a files that has been cloned from the git repository [https://github.com/RushuiGuan/learning](https://github.com/RushuiGuan/learning).
@@ -70,6 +72,7 @@
 	* Command: `git checkout tuan`
 1. Push your newly created branch to the remote repository (cloud).
 	* Command: `git push --set-upstream origin tuan`
+	* Note: you only need to use flag `--set-upstream` when it is the first push.  The flag associates your local repo tuan with the remote repo of the same name.
 1. Verify
 	* Browse to [https://github.com/RushuiGuan/learning](https://github.com/RushuiGuan/learning) and you should see the new branch under the branch dropdown.
 
