@@ -96,6 +96,6 @@
 	* Github automatically displays the current readme.md file in the repo directory.  You should be able to see your changes on the screen.
 	* Notice that your change is not in any other branches.
 1. Celebrate!!!
-2. Repeat step 5 to 9 for practics!
+2. Repeat this section for practics.
 
 	
