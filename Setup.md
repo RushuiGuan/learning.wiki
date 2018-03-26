@@ -5,7 +5,7 @@
 * [Github Desktop](https://desktop.github.com/)
 
 # Accounts
-* An outlook email account (required for visual studio community edition)
+* An outlook email account (required for the visual studio community edition)
 * A github account
 * Go to your email and find a invitation of repository `RushuiGuan/learning` and accept the invitation.
 
@@ -32,6 +32,7 @@
 		alias code="/C/Program\ Files/Microsoft\ VS\ Code/bin/code"
 		```	
 	* Save and close the notepad
+1. 
 1. Restart Git Bash
 1. Verify that Your prompt is: `[UserName]@[MachineName] MINGW64 /c/github`
 1. Verify that Visual Studio Code can be launched by typing in the command: `code`
@@ -65,12 +66,12 @@
 1. Go to the directory `/c/github/learning`
 1. Make sure that you are in the `master` branch
 	* Command: `git checkout master`
-1. Create your own branch
+1. Create your local branch
 	* Command: `git branch tuan`
 	* By typing this command, a new branch `tuan` will be created from your current branch `master`
 1. Switch to the branch that you have just created
 	* Command: `git checkout tuan`
-1. Push your newly created branch to the remote repository (cloud).
+1. Push your newly created local branch to the remote repository (cloud).
 	* Command: `git push --set-upstream origin tuan`
 	* Note: you only need to use flag `--set-upstream` when it is the first push.  The flag associates your local repo tuan with the remote repo of the same name.
 1. Verify
@@ -99,6 +100,6 @@
 	* Github automatically displays the current readme.md file in the repo directory.  You should be able to see your changes on the screen.
 	* Notice that your change is not in any other branches.
 1. Celebrate!!!
-2. Repeat this section for practics.
+1. Repeat this section for practics.
 
 	
