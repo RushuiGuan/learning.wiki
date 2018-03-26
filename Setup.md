@@ -69,7 +69,7 @@
 1. Switch to the branch that you have just created
 	* Command: `git checkout tuan`
 1. Push your newly created branch to the remote repository (cloud).
-	* Commadn: `git push origin tuan`
+	* Command: `git push --set-upstream origin tuan`
 1. Verify
 	* Browse to [https://github.com/RushuiGuan/learning](https://github.com/RushuiGuan/learning) and you should see the new branch under the branch dropdown.
 
